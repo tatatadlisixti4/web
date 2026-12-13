@@ -27,5 +27,6 @@ export const filas: FilaType[] = [
 export const filas_2: FilaType[] = [
 	{ mode: "d-----", fecha: "11-12-2026", hora: "2:09", length: "", name: "Notas", dir: true },
 	{ mode: "d-----", fecha: "11-12-2026", hora: "6:36", length: "", name: "Programas", dir: true },
-	{ mode: "-a----", fecha: "11-12-2026", hora: "6:43", length: "507", name: "Saludo.txt", dir: false },
+	{ mode: "-a----", fecha: "13-12-2026", hora: "18:20", length: "2017", name: "Poryectos.txt", dir: false },
+	{ mode: "-a----", fecha: "12-12-2026", hora: "11:43", length: "507", name: "Saludo.txt", dir: false },
 ]

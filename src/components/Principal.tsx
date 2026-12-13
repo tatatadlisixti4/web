@@ -1,11 +1,45 @@
 import Powershell from "./Powershell"
+import Ubuntu from "./Ubuntu"
+import Psql from "./Psql"
 
-export default function Principal() {
+const vistas: Record<string, React.ReactNode> = {
+	Powershell: <Powershell />,
+	Ubuntu: <Ubuntu />,
+	Psql: <Psql />
+}
+
+const fondos: Record<string, string> = {
+	Powershell: "#000000",
+	Ubuntu: "#300a24",
+	Psql: "#0b1d33"
+}
+
+type PrincipalProps = {
+	pestañaActiva: string
+} 
+
+export default function Principal({pestañaActiva}: PrincipalProps) {
+	const fondo = fondos[pestañaActiva] ?? "#000000"
 	return (
 		<div className="flex-1 p-2 min-h-0">
-			<div className="bg-black w-full h-full rounded-md px-5 pt-4 pb-6">
-				<div className="h-full overflow-y-auto">
-					<Powershell />
+			<div 
+				style={{"--fondo": fondo} as React.CSSProperties}
+				className="bg-[var(--fondo)] w-full h-full rounded-md px-5 pt-4 pb-6"
+			>
+				<div className="
+					h-full 
+					overflow-y-auto 
+					[&::-webkit-scrollbar]:w-1.5
+					[&::-webkit-scrollbar]:bg-black
+					[&::-webkit-scrollbar-track]:bg-black
+					[&::-webkit-scrollbar-thumb]:bg-[#4d4d4d]
+					[&::-webkit-scrollbar-thumb]:rounded-sm
+					[&::-webkit-scrollbar-thumb:hover]:cursor-pointer
+					[&::-webkit-scrollbar-thumb:hover]:bg-[#6b6b6b]
+					[&::-webkit-scrollbar-corner]:bg-black
+					[&::-webkit-scrollbar-button]:hidden
+				">
+					{vistas[pestañaActiva]}
 				</div>
 			</div>
 		</div>

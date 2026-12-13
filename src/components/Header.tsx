@@ -4,10 +4,13 @@ import simbolos from "../data/simbolos"
 import Simbolo from "./Simbolo"
 import plus from "../../public/static/icons/plus.svg"
 import down from "../../public/static/icons/down.svg"
-import { useState } from "react"
 
-export default function Header() {
-	const [pestañaActiva, setPestañaActiva] = useState<string>(pestañas[0].titulo)
+type HeaderProps = {
+	pestañaActiva: string
+	onSeleccionar: (titulo: string) =>  void
+}
+
+export default function Header({pestañaActiva, onSeleccionar}:  HeaderProps) {
 	return (
 		<div className="h-11 w-full flex">
 			<div className="flex-1 flex px-3 pt-2 gap-2">
@@ -18,7 +21,7 @@ export default function Header() {
 						alt={pestaña.alt}
 						titulo={pestaña.titulo}
 						activa={pestaña.titulo === pestañaActiva}
-						onSeleccionar={() => setPestañaActiva(pestaña.titulo)}
+						onSeleccionar={() => onSeleccionar(pestaña.titulo)}
 					/> 
 				))}	
 				<div className="relative w-18 gap-0.5 flex py-1 text-neutral-500"> 
