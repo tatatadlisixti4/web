@@ -1,4 +1,4 @@
-import type { FilaType } from "../types"
+import type { FilaType, FilaUbuntuType } from "../types"
 
 export const filas: FilaType[] = [
 	{ mode: "d-----", fecha: "07-12-2026", hora: "18:47", length: "", name: ".cache", dir: true },
@@ -27,6 +27,33 @@ export const filas: FilaType[] = [
 export const filas_2: FilaType[] = [
 	{ mode: "d-----", fecha: "11-12-2026", hora: "2:09", length: "", name: "Notas", dir: true },
 	{ mode: "d-----", fecha: "11-12-2026", hora: "6:36", length: "", name: "Programas", dir: true },
-	{ mode: "-a----", fecha: "13-12-2026", hora: "18:20", length: "2017", name: "Poryectos.txt", dir: false },
+	{ mode: "-a----", fecha: "13-12-2026", hora: "18:20", length: "2017", name: "CV Thadli Guerra.txt", dir: false },
 	{ mode: "-a----", fecha: "12-12-2026", hora: "11:43", length: "507", name: "Saludo.txt", dir: false },
+]
+
+export const filas_3: FilaUbuntuType[] = [
+	{ mode: "drwxr-x---", links: 15, owner: "mint", group: "mint", size: 480, mes: "Dec", dia: 13, hora: "21:57", name: ".", dir: true },
+	{ mode: "drwxr-xr-x", links: 1, owner: "root", group: "root", size: 60, mes: "Dec", dia: 13, hora: "21:54", name: "..", dir: true },
+	{ mode: "-rw-------", links: 1, owner: "mint", group: "mint", size: 0, mes: "Dec", dia: 13, hora: "21:54", name: ".ICEauthority", dir: false },
+	{ mode: "-rw-------", links: 1, owner: "mint", group: "mint", size: 49, mes: "Dec", dia: 13, hora: "21:54", name: ".Xauthority", dir: false },
+	{ mode: "-rw-------", links: 1, owner: "mint", group: "mint", size: 44, mes: "Dec", dia: 13, hora: "21:57", name: ".bash_history", dir: false },
+	{ mode: "-rw-r--r--", links: 1, owner: "mint", group: "mint", size: 220, mes: "Dec", dia: 13, hora: "21:54", name: ".bash_logout", dir: false },
+	{ mode: "-rw-r--r--", links: 1, owner: "mint", group: "mint", size: 3771, mes: "Dec", dia: 13, hora: "21:54", name: ".bashrc", dir: false },
+	{ mode: "drwx------", links: 11, owner: "mint", group: "mint", size: 220, mes: "Dec", dia: 13, hora: "21:54", name: ".cache", dir: true },
+	{ mode: "drwxr-xr-x", links: 12, owner: "mint", group: "mint", size: 320, mes: "Dec", dia: 13, hora: "21:57", name: ".config", dir: true },
+	{ mode: "drwx------", links: 3, owner: "mint", group: "mint", size: 60, mes: "Dec", dia: 13, hora: "21:54", name: ".gnupg", dir: true },
+	{ mode: "-rw-r--r--", links: 1, owner: "mint", group: "mint", size: 22, mes: "Dec", dia: 13, hora: "21:54", name: ".gtkrc-2.0", dir: false },
+	{ mode: "-rw-r--r--", links: 1, owner: "mint", group: "mint", size: 516, mes: "Dec", dia: 13, hora: "21:54", name: ".gtkrc-xfce", dir: false },
+	{ mode: "drwx------", links: 2, owner: "mint", group: "mint", size: 40, mes: "Dec", dia: 13, hora: "21:54", name: ".gvfs", dir: true },
+	{ mode: "drwxr-xr-x", links: 4, owner: "mint", group: "mint", size: 80, mes: "Dec", dia: 13, hora: "21:54", name: ".local", dir: true },
+	{ mode: "-rw-r--r--", links: 1, owner: "mint", group: "mint", size: 807, mes: "Dec", dia: 13, hora: "21:54", name: ".profile", dir: false },
+	{ mode: "-rw-------", links: 1, owner: "mint", group: "mint", size: 4353, mes: "Dec", dia: 13, hora: "21:55", name: ".xsession-errors", dir: false },
+	{ mode: "drwxr-xr-x", links: 2, owner: "mint", group: "mint", size: 80, mes: "Dec", dia: 13, hora: "21:58", name: "Desktop", dir: true },
+	{ mode: "drwxr-xr-x", links: 2, owner: "mint", group: "mint", size: 40, mes: "Dec", dia: 13, hora: "21:54", name: "Documents", dir: true },
+	{ mode: "drwxr-xr-x", links: 2, owner: "mint", group: "mint", size: 40, mes: "Dec", dia: 13, hora: "21:54", name: "Downloads", dir: true },
+	{ mode: "drwxr-xr-x", links: 2, owner: "mint", group: "mint", size: 40, mes: "Dec", dia: 13, hora: "21:54", name: "Music", dir: true },
+	{ mode: "drwxr-xr-x", links: 2, owner: "mint", group: "mint", size: 40, mes: "Dec", dia: 13, hora: "21:54", name: "Pictures", dir: true },
+	{ mode: "drwxr-xr-x", links: 2, owner: "mint", group: "mint", size: 40, mes: "Dec", dia: 13, hora: "21:54", name: "Public", dir: true },
+	{ mode: "drwxr-xr-x", links: 2, owner: "mint", group: "mint", size: 40, mes: "Dec", dia: 13, hora: "21:54", name: "Templates", dir: true },
+	{ mode: "drwxr-xr-x", links: 2, owner: "mint", group: "mint", size: 40, mes: "Dec", dia: 13, hora: "21:54", name: "Videos", dir: true },
 ]

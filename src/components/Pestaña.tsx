@@ -11,7 +11,7 @@ export default function Pestaña({src, alt, titulo, activa, onSeleccionar}: Pest
 		<div 
 			onClick={onSeleccionar}
 			className={
-				` rounded-lg w-60 shadow flex justify-center items-center pr-1 pl-2 gap-2 cursor-pointer
+				` rounded-lg w-60 shadow flex justify-center items-center pr-1 pl-2 gap-2 cursor-pointer hover:bg-black transition-colors ease-linear 
 				${activa ? "bg-black" : "bg-neutral-700"}
 				`
 			}

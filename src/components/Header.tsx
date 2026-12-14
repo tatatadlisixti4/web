@@ -33,7 +33,7 @@ export default function Header({pestañaActiva, onSeleccionar}:  HeaderProps) {
 						<img className="size-full" src={down} alt="Down" />
 					</div>
 				</div>
-				<div className="ml-auto w-38 p-1 rounded-md flex gap-2 justify-center items-center bg-black">
+				<div className="ml-auto w-38 p-1 rounded-md flex gap-2 justify-center items-center bg-zinc-700">
 					{simbolos.map(simbolo => (
 						<Simbolo 
 							key={simbolo.titulo}

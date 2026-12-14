@@ -11,7 +11,7 @@ const vistas: Record<string, React.ReactNode> = {
 const fondos: Record<string, string> = {
 	Powershell: "#000000",
 	Ubuntu: "#300a24",
-	Psql: "#0b1d33"
+	Psql: "#002456"
 }
 
 type PrincipalProps = {
@@ -24,7 +24,7 @@ export default function Principal({pestañaActiva}: PrincipalProps) {
 		<div className="flex-1 p-2 min-h-0">
 			<div 
 				style={{"--fondo": fondo} as React.CSSProperties}
-				className="bg-[var(--fondo)] w-full h-full rounded-md px-5 pt-4 pb-6"
+				className="bg-[var(--fondo)] w-full h-full rounded-md px-4 pt-3 pb-5"
 			>
 				<div className="
 					h-full 

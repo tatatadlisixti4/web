@@ -12,3 +12,16 @@ export type FilaType = {
 	name: string
 	dir: boolean
 }
+
+export type FilaUbuntuType = {
+	mode: string
+	links: number
+	owner: string
+	group: string
+	size: number
+	mes: string
+	dia: number
+	hora: string
+	name: string
+	dir: boolean	
+}
