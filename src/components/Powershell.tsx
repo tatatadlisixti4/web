@@ -1,81 +1,70 @@
-import TerminalGridUbuntu from "./TerminalGridUbuntu";
-import { filas_3 } from "../data/filas";
+import { filas_2 } from "../data/filas"
+import TerminalGrid from "./TerminalGrid"
 
-export default function Ubuntu() {
+export default function Powershell() {
 	return (
-		<div className="flex flex-col text-gray-200 text-xs sm:text-sm font-powershell">
-			<div className="text-emerald-500">
-				thadli@ubuntu
-				<span className="text-gray-200">:</span>
-				<span className="text-blue-600">~</span>
-				<span className="text-gray-200">{"$"}</span> 
-				<span className="text-gray-200"> ls -la</span>
-			</div>
-			<TerminalGridUbuntu filas={filas_3} total={36} />
-			<div className="text-emerald-500">
-				thadli@ubuntu
-				<span className="text-gray-200">:</span>
-				<span className="text-blue-600">~</span>
-				<span className="text-gray-200">{"$"}</span> 
-				<span className="text-gray-200"> cd Desktop/ ; ls P*</span>
-			</div>
-			<div>Proyectos.txt</div>
-			<div className="text-emerald-500">
-				thadli@ubuntu
-				<span className="text-gray-200">:</span>
-				<span className="text-blue-600">~</span>
-				<span className="text-gray-200">{"$"}</span> 
-				<span className="text-gray-200"> cat Proyectos.txt</span>
-			</div>
-			
-			<br></br>
-			<div>Proyectos desarrollados</div>
-			<br></br>
+		<div className="text-gray-200 text-xs sm:text-sm font-powershell">
+			<div>PowerShell 7.7.0</div>
+			<div className="whitespace-pre">PS C:\Users\thadl{">"} <span className="text-amber-100">sl <span className="text-gray-200">.\Desktop\ ;</span> gci</span></div>
+			<br />
+			<div className="pl-4 sm:pl-8">Directorio: C:\Users\thadl\Desktop</div>
 
-			<div>[1] Plataforma de Logística Inversa y Control Operacional</div>
-			<div className="pl-4 sm:pl-8">Plataforma modular en Python y Playwright sobre un WMS. Automatiza consultas de saldos, reubicaciones y el ciclo completo de devoluciones, con recepción código a código y cuadratura en cero. Incluye una estación de auditoría por escaneo EAN y lote, y etiquetas Zebra ZPL con DataMatrix.</div>
-			<div className="pl-4 sm:pl-8">Stack: Python, Playwright, ZPL, DataMatrix</div>
-			<br></br>
-
-			<div>[2] Ecosistema ETL y Analítica de Logística Inversa e Inventario</div>
-			<div className="pl-4 sm:pl-8">Pipelines que consolidan datos de WMS, sistemas de tienda y portal de facturación (con parseo de XML). Cruces relacionales en Power Query para valorizar devoluciones por canal. Dashboard de 6 vistas en Power BI: SLA, merma bruta/neta, riesgo de devoluciones y control de saldos.</div>
-			<div className="pl-4 sm:pl-8">Stack: Python, Playwright, Power Query, Power BI</div>
-			<br></br>
-
-			<div>[3] Plataforma ETL de Inventario para Tiendas</div>
-			<div className="pl-4 sm:pl-8">Extracción masiva de más de 500k registros de ajustes de inventario y vouchers para control y auditoría. Tableros de KPIs con evolución semanal y mensual por tienda, SKU y monto, para priorizar quiebres.</div>
-			<div className="pl-4 sm:pl-8">Stack: Python, Playwright, Pandas, Power BI</div>
-			<br></br>
-
-			<div>[4] Sistema de Gestión de Devoluciones E-commerce</div>
-			<div className="pl-4 sm:pl-8">Plataforma en Python para trazabilidad de bultos, auditorías y clasificación de productos. Automatización individual y por lote para cambiar estados, extraer detalles y generar rótulos ZPL.</div>
-			<div className="pl-4 sm:pl-8">Stack: Python, Playwright, Pandas, ZPL</div>
-			<br></br>
-
-			<div>[5] Generador de Etiquetas Logísticas para Marketing</div>
-			<div className="pl-4 sm:pl-8">ETL que lee planillas de pedidos en Excel, agrupa y cruza datos, y genera ZPL nativo en lote para imprimir directo en Zebra. Reemplaza el armado manual en PowerPoint, diapositiva por diapositiva.</div>
-			<div className="pl-4 sm:pl-8">Stack: Python, Pandas, OpenPyXL, ZPL</div>
-			<br></br>
-
-			<div>[+] Tesis: Optimización de Modelos CNN para Inferencia en Dispositivos Embebidos</div>
-			<div className="pl-4 sm:pl-8">Pruning, batch normalization y conversión de modelos para inferencia acelerada.</div>
-			<div className="pl-4 sm:pl-8">Stack: Python, TensorFlow, ONNX, TensorRT, NVIDIA Jetson</div>
-			<br></br>
-
-
-
-			<div className="text-emerald-500 flex gap-2">
-				<div className="">
-					thadli@ubuntu
-					<span className="text-gray-200">:</span>
-					<span className="text-blue-600">~</span>
-					<span className="text-gray-200">{"$"}</span> 
-
-				</div>
-				<input className="focus:outline-none text-gray-200 flex-1"></input>
+			{/* Tabla: sin wrap, con scroll horizontal propio si no cabe */}
+			<div className="whitespace-pre">
+				<TerminalGrid filas={filas_2} />
 			</div>
 
+			<div className="whitespace-pre">PS C:\Users\thadl{">"} <span className="text-amber-100">gc <span className="text-gray-200">.\Saludo.txt</span></span></div>
+			<br />
+			<div>Hello, friend.</div>
+			<br />
 
+			<div className="break-words">PS C:\Users\thadl\Desktop{">"} <span className="text-amber-100">gc <span className="text-gray-200">"CV Thadli Guerra.txt"</span></span></div>
+			<br />
+
+			<div>THADLI FANGUI GUERRA IBARRA</div>
+			<div>Ingeniero Civil Informático | Ingeniería de Datos y Automatización</div>
+			<div>Santiago, Región Metropolitana</div>
+			<div className="break-words">tg.ibarra64@gmail.com | linkedin.com/in/thadliguerra</div>
+			<br />
+
+			<div>PERFIL PROFESIONAL</div>
+			<div className="pl-4 sm:pl-8">
+				Especializado en desarrollo en Python, automatización de procesos e ingeniería de datos. Diseño soluciones modulares y flujos ETL que integran sistemas WMS, trazabilidad logística y tableros en Power BI, combinando formación técnica con conocimiento directo de la operación en centros de distribución.
+			</div>
+			<br />
+
+			<div>COMPETENCIAS TÉCNICAS</div>
+			<div className="pl-4 sm:pl-8">Desarrollo: Python, TypeScript / Node.js, Git, Linux, Playwright</div>
+			<div className="pl-4 sm:pl-8">Datos y BI: SQL, ETL, Pandas, Power BI, Power Query, Modelado Relacional</div>
+			<div className="pl-4 sm:pl-8">WMS: GetPoint ATC, Oracle, Zebra ZPL, DataMatrix, HU / LPN</div>
+			<div className="pl-4 sm:pl-8">Operaciones: Logística Inversa, Control de Inventario, SLA</div>
+			<br />
+
+			<div>EXPERIENCIA PROFESIONAL</div>
+			<div className="pl-4 sm:pl-8">Empresas DBS | Ingeniero de Software y Automatización | Julio 2025 - Actualidad</div>
+			<div className="pl-4 sm:pl-8">- Plataforma modular de logística inversa sobre WMS, con auditoría por escaneo y etiquetas ZPL.</div>
+			<div className="pl-4 sm:pl-8">- Pipelines ETL multi-fuente y dashboard de 6 vistas en Power BI (SLA, merma, riesgo, saldos).</div>
+			<div className="pl-4 sm:pl-8">- Extracción masiva de más de 500k registros de ajustes de inventario de tiendas.</div>
+			<div className="pl-4 sm:pl-8">- Gestión de devoluciones e-commerce y generación de etiquetas ZPL en lote para marketing.</div>
+			<br />
+
+			<div>PRÁCTICA PROFESIONAL</div>
+			<div className="pl-4 sm:pl-8">Universidad Católica del Maule | Machine Learning | 2024</div>
+			<div className="pl-4 sm:pl-8">
+				Despliegue de modelos de visión computacional en NVIDIA Jetson y Raspberry Pi con Python, TensorFlow, ONNX y TensorRT.
+			</div>
+			<br />
+
+			<div>EDUCACIÓN</div>
+			<div className="pl-4 sm:pl-8">Ingeniería Civil Informática | Universidad Católica del Maule | 2019 - 2024</div>
+			<div className="pl-4 sm:pl-8">Tesis: Optimización de Modelos CNN para Inferencia en Dispositivos Embebidos</div>
+			<br />
+
+			<div className="flex gap-1">
+				<div className="shrink-0 whitespace-pre">PS C:\Users\thadl\Desktop{">"}</div>
+				<input className="min-w-0 bg-transparent focus:outline-none flex-1" type="text" />
+			</div>
 		</div>
 	)
 }
