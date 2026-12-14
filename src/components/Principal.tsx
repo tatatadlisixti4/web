@@ -29,14 +29,16 @@ export default function Principal({pestañaActiva}: PrincipalProps) {
 				<div className="
 					h-full 
 					overflow-y-auto 
+					overflow-x-auto 
 					[&::-webkit-scrollbar]:w-1.5
-					[&::-webkit-scrollbar]:bg-black
-					[&::-webkit-scrollbar-track]:bg-black
+					[&::-webkit-scrollbar]:h-1.5
+					[&::-webkit-scrollbar]:bg-[var(--fondo)]
+					[&::-webkit-scrollbar-track]:bg-[var(--fondo)]
 					[&::-webkit-scrollbar-thumb]:bg-[#4d4d4d]
 					[&::-webkit-scrollbar-thumb]:rounded-sm
 					[&::-webkit-scrollbar-thumb:hover]:cursor-pointer
 					[&::-webkit-scrollbar-thumb:hover]:bg-[#6b6b6b]
-					[&::-webkit-scrollbar-corner]:bg-black
+					[&::-webkit-scrollbar-corner]:bg-[var(--fondo)]
 					[&::-webkit-scrollbar-button]:hidden
 				">
 					{vistas[pestañaActiva]}
